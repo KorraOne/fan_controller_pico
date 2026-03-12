@@ -1,0 +1,14 @@
+# Build artifacts
+build/
+*.o
+*.elf
+*.bin
+*.uf2
+*.exe
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
